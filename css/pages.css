@@ -1,0 +1,398 @@
+/* =====================================================
+   INNER PAGES — ABOUT US (IRONCORE FITNESS CENTER)
+   ===================================================== */
+
+.about-hero {
+  position: relative;
+  background-color: var(--color-dark);
+  background-image:
+    radial-gradient(circle at 82% 28%, rgba(215, 123, 72, 0.16), transparent 48%),
+    radial-gradient(circle at 14% 85%, rgba(215, 123, 72, 0.06), transparent 45%);
+  padding-block: clamp(56px, 6.5vw, 88px);
+  border-bottom: 1px solid var(--color-stroke-dark);
+}
+
+.about-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 68px);
+}
+
+.about-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.about-hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.2vw, 3.85rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  color: var(--color-text-light);
+  text-transform: uppercase;
+}
+
+.about-hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 600px;
+}
+
+.about-hero__copy p {
+  font-size: 0.96875rem;
+  line-height: 1.7;
+  color: var(--color-text-muted-light);
+}
+
+.about-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 6px;
+}
+
+.about-hero__media {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.about-hero__frame {
+  width: 100%;
+  max-width: 430px;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-photo);
+  overflow: hidden;
+  border: 1px solid var(--color-stroke-dark);
+  background-color: #181614;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+}
+
+.about-hero__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Mission & Vision */
+.mission-vision {
+  background-color: var(--color-light);
+  padding-block: clamp(60px, 7vw, 92px);
+  border-bottom: 1px solid var(--color-stroke-light);
+}
+
+.mv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.mv-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 3.5vw, 40px);
+  background-color: var(--color-warm);
+  border: 1px solid var(--color-stroke-light);
+  border-radius: var(--radius-card);
+}
+
+.mv-card--dark {
+  background-color: var(--color-dark);
+  border-color: var(--color-stroke-dark);
+  color: var(--color-text-light);
+}
+
+.mv-card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.mv-card__title {
+  margin-top: 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--color-dark);
+}
+
+.mv-card--dark .mv-card__title {
+  color: var(--color-text-light);
+}
+
+.mv-card__text {
+  margin-top: 16px;
+  font-size: 0.96875rem;
+  line-height: 1.7;
+  color: var(--color-text-muted-dark);
+}
+
+.mv-card--dark .mv-card__text {
+  color: var(--color-text-muted-light);
+}
+
+/* Why Choose Ironcore (5 Symmetrical Bento Cards) */
+.why-ironcore {
+  background-color: var(--color-warm);
+  padding-block: clamp(60px, 7vw, 92px);
+  border-bottom: 1px solid var(--color-stroke-light);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.why-card {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background-color: var(--color-light);
+  border: 1px solid var(--color-stroke-light);
+  border-radius: var(--radius-card);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.why-card:nth-child(4),
+.why-card:nth-child(5) {
+  grid-column: span 3;
+}
+
+.why-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(18, 18, 18, 0.06);
+}
+
+.why-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.why-card__num {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--color-primary);
+}
+
+.why-card__pill {
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-warm);
+  border: 1px solid var(--color-stroke-light);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-muted-dark);
+}
+
+.why-card__title {
+  margin-top: 20px;
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-dark);
+}
+
+.why-card__desc {
+  margin-top: 10px;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--color-text-muted-dark);
+}
+
+/* Coaches Section */
+.coaches-section {
+  background-color: var(--color-light);
+  padding-block: clamp(60px, 7vw, 92px);
+  border-bottom: 1px solid var(--color-stroke-light);
+}
+
+.coaches-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.coach-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--color-warm);
+  border: 1px solid var(--color-stroke-light);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.coach-card__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #dfd8ca;
+}
+
+.coach-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.coach-card__body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.coach-card__role {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.coach-card__name {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.coach-card__bio {
+  margin-top: 10px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text-muted-dark);
+}
+
+/* Our Philosophy Dark Feature */
+.about-philosophy {
+  background-color: var(--color-dark);
+  background-image: radial-gradient(
+    circle at 80% 30%,
+    rgba(215, 123, 72, 0.12),
+    transparent 48%
+  );
+  padding-block: clamp(64px, 7.5vw, 96px);
+}
+
+.about-philosophy__quote {
+  margin-top: 18px;
+  max-width: 900px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  color: var(--color-text-light);
+}
+
+.about-philosophy__pillars {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--color-stroke-dark);
+  border-radius: 18px;
+  background-color: rgba(25, 25, 25, 0.9);
+  overflow: hidden;
+}
+
+.pillar-cell {
+  padding: 28px 30px;
+}
+
+.pillar-cell + .pillar-cell {
+  border-left: 1px solid var(--color-stroke-dark);
+}
+
+.pillar-cell__label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.pillar-cell__title {
+  margin-top: 10px;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+
+.pillar-cell__desc {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text-muted-light);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .about-hero__grid,
+  .mv-grid,
+  .coaches-grid,
+  .about-philosophy__pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero__media {
+    justify-content: flex-start;
+  }
+
+  .about-hero__frame {
+    max-width: 100%;
+    max-height: 440px;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .why-card,
+  .why-card:nth-child(4),
+  .why-card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .why-card:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+
+  .pillar-cell + .pillar-cell {
+    border-left: 0;
+    border-top: 1px solid var(--color-stroke-dark);
+  }
+}
+
+@media (max-width: 600px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-card:nth-child(5) {
+    grid-column: span 1;
+  }
+}

@@ -1,0 +1,33 @@
+:root {
+  /* Color Tokens */
+  --color-primary: #D77B48;
+  --color-primary-hover: #C56936;
+  --color-dark: #121212;
+  --color-dark-card: #191919;
+  --color-light: #FAF8F3;
+  --color-warm: #F2EEE6;
+  --color-white: #FFFFFF;
+
+  --color-text-dark: #121212;
+  --color-text-muted-dark: #69645C;
+  --color-text-light: #F4F1E9;
+  --color-text-muted-light: #A7A49F;
+  --color-text-subtle-light: #A9A3A4;
+
+  --color-stroke-light: #DAD6CE;
+  --color-stroke-dark: rgba(255, 255, 255, 0.12);
+
+  /* Typography */
+  --font-display: 'Sora', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --text-h1: clamp(2rem, 4.3vw, 4.15rem);
+  --text-lead: clamp(0.95rem, 1.15vw, 1.0625rem);
+
+  /* Layout & Radii */
+  --container-max: 1240px;
+  --gutter-x: clamp(20px, 4vw, 48px);
+  --radius-pill: 999px;
+  --radius-card: 16px;
+  --radius-photo: 24px;
+  --transition-base: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
