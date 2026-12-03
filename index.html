@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ironcore Fitness Center — Pusat Kebugaran &amp; Program Latihan</title>
+  <meta name="description" content="Ironcore Fitness Center adalah pusat kebugaran modern dengan fasilitas lengkap, pelatih profesional, dan program latihan terstruktur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- 1. ANNOUNCEMENT BAR & HEADER (Rendered by js/layout.js) -->
+  <div id="site-announcement"></div>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow__dash" aria-hidden="true"></span>
+            Train With Purpose · Live With Strength
+          </p>
+
+          <h1 class="hero-title" id="hero-heading">
+            Welcome to Ironcore Fitness Center
+          </h1>
+
+          <p class="hero-lead">
+            IRONCORE FITNESS CENTER merupakan pusat kebugaran modern yang menyediakan fasilitas olahraga lengkap, pelatih profesional, dan program latihan terstruktur untuk membantu Anda mencapai kebugaran optimal.
+          </p>
+
+          <div class="hero-actions">
+            <a href="courses.html" class="btn btn--primary btn--lg">Explore Courses →</a>
+            <a href="about.html#coaches" class="btn btn--light btn--lg">Meet Your Coach</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-media__frame">
+            <img
+              src="assets/images/hero-fitness.jpg"
+              alt="Atlet mengangkat dumbbell di Ironcore Fitness Center"
+              width="484"
+              height="605"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CATEGORY SHOWCASE (QUICK DISCOVER) -->
+    <section class="categories" id="kategori" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow eyebrow--dark">
+              <span class="eyebrow__dash" aria-hidden="true"></span>
+              Disiplin Latihan · Quick Discover
+            </p>
+            <h2 class="section-heading" id="categories-heading">
+              Kategori Kursus
+            </h2>
+          </div>
+
+          <div class="section-header-aside">
+            <p class="section-header-meta">
+              6 kategori utama, 112 pelajaran terstruktur. Pilih disiplin yang paling sesuai dengan tujuan kebugaran Anda saat ini.
+            </p>
+            <a href="courses.html" class="link-inline">Lihat Semua Program ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container-wide">
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. STATS STRIP -->
+    <section class="stats-strip" aria-label="Statistik Ironcore Fitness Center">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-item__value">12<span>+</span></div>
+          <div class="stat-item__label">Program Latihan Aktif</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__value">112</div>
+          <div class="stat-item__label">Pelajaran Terstruktur</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__value">1.200<span>+</span></div>
+          <div class="stat-item__label">Anggota Aktif Bergabung</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__value">4.9<span>★</span></div>
+          <div class="stat-item__label">Rating Kepuasan Member</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PHILOSOPHY (FILOSOFI KAMI) -->
+    <section class="philosophy" id="filosofi" aria-labelledby="philosophy-heading">
+      <div class="container philosophy-grid">
+        <div class="philosophy-media">
+          <div class="philosophy-media__frame">
+            <img
+              src="assets/images/philosophy-fitness.jpg"
+              alt="Pelatih Ironcore Fitness Center berlatih dumbbell di studio"
+              width="540"
+              height="680"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <div class="philosophy-content">
+          <p class="eyebrow eyebrow--dark">
+            <span class="eyebrow__dash" aria-hidden="true"></span>
+            Filosofi Kami
+          </p>
+
+          <h2 class="philosophy-title" id="philosophy-heading">
+            Kebugaran bukan hanya tentang penampilan, tetapi juga kesehatan
+          </h2>
+
+          <p class="philosophy-lead">
+            Kami percaya setiap anggota berhak mendapatkan bimbingan profesional, program terukur, dan lingkungan latihan yang mendukung perkembangan fisik maupun mental secara berkelanjutan.
+          </p>
+
+          <ol class="philosophy-list">
+            <li class="philosophy-item">
+              <span class="philosophy-item__num">01</span>
+              <div>
+                <h3 class="philosophy-item__title">Pendekatan Latihan Terpersonalisasi</h3>
+                <p class="philosophy-item__desc">
+                  Setiap program disusun sesuai tingkat kebugaran dan target masing-masing anggota agar progres tercapai aman dan konsisten.
+                </p>
+              </div>
+            </li>
+            <li class="philosophy-item">
+              <span class="philosophy-item__num">02</span>
+              <div>
+                <h3 class="philosophy-item__title">Teknik Gerakan yang Benar</h3>
+                <p class="philosophy-item__desc">
+                  Pelatih bersertifikat membimbing setiap postur dan eksekusi gerakan untuk memaksimalkan hasil sekaligus mencegah cedera.
+                </p>
+              </div>
+            </li>
+            <li class="philosophy-item">
+              <span class="philosophy-item__num">03</span>
+              <div>
+                <h3 class="philosophy-item__title">Kebiasaan Sehat Jangka Panjang</h3>
+                <p class="philosophy-item__desc">
+                  Kami membangun rutinitas olahraga dan pemulihan yang realistis sehingga Anda dapat merasakan energi optimal setiap hari.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COURSES GRID (PROGRAM LATIHAN TERPISAH & BERBAGAI JENIS) -->
+    <section class="courses" id="program" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow eyebrow--dark">
+              <span class="eyebrow__dash" aria-hidden="true"></span>
+              Choose Your Path · 6 Program · 18 Jenis Latihan
+            </p>
+            <h2 class="section-heading" id="courses-heading">
+              PROGRAM LATIHAN ANDA
+            </h2>
+          </div>
+
+          <a href="courses.html" class="link-inline">Buka Katalog Penuh ↗</a>
+        </div>
+
+        <div class="filter-bar" id="programFilterBar" role="group" aria-label="Filter program latihan"></div>
+
+        <div class="program-groups" id="programGroups"></div>
+      </div>
+    </section>
+
+    <!-- 7. HOW IT WORKS -->
+    <section class="how-it-works" id="cara-kerja" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="how-it-works__header">
+          <p class="eyebrow">
+            <span class="eyebrow__dash" aria-hidden="true"></span>
+            Cara Kerja Program
+          </p>
+          <h2 class="section-heading section-heading--light" id="how-heading">
+            Latihan Anda. Terstruktur untuk Hasil Nyata.
+          </h2>
+          <p class="how-it-works__lead">
+            Sistem keanggotaan Ironcore memandu setiap langkah dari awal pendaftaran hingga pencapaian target kebugaran Anda.
+          </p>
+        </div>
+
+        <div class="steps-panel">
+          <article class="step-card">
+            <div class="step-card__num">01</div>
+            <h3 class="step-card__title">Daftar &amp; Pilih Program</h3>
+            <p class="step-card__desc">
+              Pilih program dan jenis latihan sesuai level serta kebutuhan tubuh Anda dengan bimbingan awal tim pelatih kami.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num">02</div>
+            <h3 class="step-card__title">Ikuti Jadwal Latihan</h3>
+            <p class="step-card__desc">
+              Jalankan setiap sesi latihan secara konsisten sesuai jadwal yang telah ditentukan baik di studio maupun mandiri.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num">03</div>
+            <h3 class="step-card__title">Evaluasi Bersama Pelatih</h3>
+            <p class="step-card__desc">
+              Dapatkan koreksi teknik, penyesuaian beban, serta masukan nutrisi mingguan langsung dari pelatih berpengalaman.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__num">04</div>
+            <h3 class="step-card__title">Pantau Progres Berkala</h3>
+            <p class="step-card__desc">
+              Catat perkembangan kekuatan, komposisi tubuh, dan daya tahan Anda secara bertahap dengan hasil yang terukur.
+            </p>
+          </article>
+        </div>
+
+        <div class="how-it-works__cta">
+          <a href="dashboard.html" class="btn btn--primary btn--lg">
+            See The Member Dashboard →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS -->
+    <section class="testimonials" id="testimoni" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow__dash" aria-hidden="true"></span>
+              Testimoni Pelanggan
+            </p>
+            <h2 class="section-heading section-heading--light" id="testimonials-heading">
+              Real People. Real Progress.
+            </h2>
+          </div>
+
+          <p class="section-header-meta section-header-meta--light">
+            Kisah nyata anggota Ironcore Fitness Center yang berhasil membangun kekuatan dan konsistensi latihan.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <svg class="testimonial-card__quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+              </svg>
+              <p class="testimonial-card__quote">
+                “Setelah rutin berlatih di IRONCORE FITNESS CENTER, tubuh saya terasa jauh lebih bugar dan bertenaga sepanjang hari.”
+              </p>
+            </div>
+
+            <div class="testimonial-card__bottom">
+              <div class="testimonial-author">
+                <span class="testimonial-author__avatar" aria-hidden="true">SM</span>
+                <div>
+                  <div class="testimonial-author__name">Sarah Mitchell</div>
+                  <div class="testimonial-author__program">Latihan Kekuatan · 8 Minggu</div>
+                </div>
+              </div>
+
+              <div class="testimonial-metrics">
+                <div>
+                  <div class="testimonial-metric__label">Durasi</div>
+                  <div class="testimonial-metric__value">8 Minggu</div>
+                </div>
+                <div>
+                  <div class="testimonial-metric__label">Berat Badan</div>
+                  <div class="testimonial-metric__value">-6 kg</div>
+                </div>
+                <div>
+                  <div class="testimonial-metric__label">Kekuatan</div>
+                  <div class="testimonial-metric__value">+38%</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <svg class="testimonial-card__quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+              </svg>
+              <p class="testimonial-card__quote">
+                “Peralatan lengkap, studio sangat bersih, dan program latihan yang diberikan terasa personal serta mudah diikuti.”
+              </p>
+            </div>
+
+            <div class="testimonial-card__bottom">
+              <div class="testimonial-author">
+                <span class="testimonial-author__avatar" aria-hidden="true">DC</span>
+                <div>
+                  <div class="testimonial-author__name">Daniel Carter</div>
+                  <div class="testimonial-author__program">Pembentukan Kebugaran · 12 Minggu</div>
+                </div>
+              </div>
+
+              <div class="testimonial-metrics">
+                <div>
+                  <div class="testimonial-metric__label">Durasi</div>
+                  <div class="testimonial-metric__value">12 Minggu</div>
+                </div>
+                <div>
+                  <div class="testimonial-metric__label">Squat Max</div>
+                  <div class="testimonial-metric__value">+45 kg</div>
+                </div>
+                <div>
+                  <div class="testimonial-metric__label">Stamina</div>
+                  <div class="testimonial-metric__value">+42%</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <svg class="testimonial-card__quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+              </svg>
+              <p class="testimonial-card__quote">
+                “Pengalaman latihan yang luar biasa! Instruktur sangat ramah, sabar, dan membantu saya pulih dari keluhan punggung.”
+              </p>
+            </div>
+
+            <div class="testimonial-card__bottom">
+              <div class="testimonial-author">
+                <span class="testimonial-author__avatar" aria-hidden="true">MR</span>
+                <div>
+                  <div class="testimonial-author__name">Maya Reynolds</div>
+                  <div class="testimonial-author__program">Latihan Mobilitas · 6 Minggu</div>
+                </div>
+              </div>
+
+              <div class="testimonial-metrics">
+                <div>
+                  <div class="testimonial-metric__label">Durasi</div>
+                  <div class="testimonial-metric__value">6 Minggu</div>
+                </div>
+                <div>
+                  <div class="testimonial-metric__label">Mobilitas</div>
+                  <div class="testimonial-metric__value">94/100</div>
+                </div>
+                <div>
+                  <div class="testimonial-metric__label">Punggung</div>
+                  <div class="testimonial-metric__value">Pulih</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BOTTOM CTA -->
+    <section class="bottom-cta" aria-labelledby="bottom-cta-heading">
+      <div class="container bottom-cta__inner">
+        <p class="eyebrow">
+          <span class="eyebrow__dash" aria-hidden="true"></span>
+          Bergabung Sekarang
+        </p>
+
+        <h2 class="bottom-cta__title" id="bottom-cta-heading">
+          Your Strongest Chapter, <span class="bottom-cta__accent">Mulai Sekarang.</span>
+        </h2>
+
+        <p class="bottom-cta__subtitle">
+          Mulai perjalanan transformasi fisik Anda dengan jadwal terarah, bimbingan pelatih profesional, dan fasilitas lengkap di Ironcore Fitness Center.
+        </p>
+
+        <div class="bottom-cta__actions">
+          <a href="membership.html" class="btn btn--primary btn--lg">Mulai Sekarang</a>
+          <a href="courses.html" class="btn btn--outline-dark btn--lg">Jelajahi Kelas</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER (Rendered by js/layout.js) -->
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
